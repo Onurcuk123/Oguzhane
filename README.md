@@ -1,2 +1,2 @@
 # Oguzhane
-Oguzhane
+Oguzhane ye hosgeldin
