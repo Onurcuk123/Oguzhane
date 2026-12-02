@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between; /* titel links, nav rechts */
+    align-items: center;
+    background-color: hsl(28 35% 58%);
+    padding: 10px 20px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;      /* li's naast elkaar i.p.v. onder elkaar */
+    gap: 20px;
+    list-style: none;   /* bolletjes weg */
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none; /* onderstreping weg */
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #444;
+}
+
+img {
+    max-width: 30%;
+    height: auto;
+    align-items: center;
+}
